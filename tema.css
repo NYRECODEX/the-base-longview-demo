@@ -1,0 +1,8 @@
+:root{
+--bg:#111916;--bgr:17 25 22;--bg2:#1c2823;--ink:#f7f3e8;--mute:#b3beb5;--line:#35463e;
+--p:#e4572e;--onp:#111916;--a:#f2c14e;--ona:#111916;--r:4px;
+--disp:'Alfa Slab One',Rockwell,serif;--body:'Work Sans',Arial,sans-serif;--dw:400;--ds:normal;--dc:none;--dt:0;
+--h1:clamp(3.4rem,17vw,8.6rem);--h1b:clamp(3rem,14.4vw,7rem);--h1l:.95;--h2:clamp(2.1rem,5.2vw,3.9rem);--h1d:min(10.5vw,20vh,8.6rem);--h1bd:min(8.4vw,16vh,6.8rem);
+--pos:50% 62%;--posm:60% 60%;--foto:saturate(.8) contrast(1.05);
+}
+.week,.day-tabs{--days:6}
